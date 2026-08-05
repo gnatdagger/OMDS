@@ -1,1 +1,1 @@
-#DX69902- Course Materials
+#DX69902- Course Materials- AI for leaders
